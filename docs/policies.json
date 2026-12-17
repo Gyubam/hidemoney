@@ -24907,7 +24907,7 @@
             "성동구청 홈페이지 온라인 예약, 방문 및 전화 예약"
         ],
         "applicationOrg": "서울특별시 성동구",
-        "applicationUrl": "https://www.sd.go.kr/main/contents.do?key=1201&amp;",
+        "applicationUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2160059&bnefType=all&svcId=303000000320",
         "grantType": [
             "기타(상담)"
         ],
@@ -39159,7 +39159,7 @@
             "- 유의사항 : 선착순 접수로 인해 교육 희망 인원이 많은 경우 접수가 조기 마감될 수 있음"
         ],
         "applicationOrg": "서울특별시 은평구",
-        "applicationUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2101108&bnefType=all&svcId=311000000147",
+        "applicationUrl": "https://www.ep.go.kr/totalApply/contents.do?key=7152",
         "grantType": [
             "기타(교육)"
         ],
@@ -165329,10 +165329,10 @@
     {
         "id": "450000000147",
         "title": "자살고위험군 심리상담 지원",
-        "amount": 50000,
+        "amount": 0,
         "deadline": "",
         "category": "생활",
-        "summary": "자살고위험군 심리상담 지원(연중)\r\n- 1인당  50,000원*10회",
+        "summary": "자살고위험군 심리상담 지원(연중)\r\n- 1인당  최대 10회기 지원",
         "period": "",
         "eligibility": [
             "지원대상 : 공주시에 주민등록을 둔 우울증 등 자살고위험군",
@@ -165341,11 +165341,11 @@
         ],
         "documents": [
             {
-                "name": "심리상담 의뢰서"
+                "name": "해당없음"
             }
         ],
         "procedure": [
-            "공주시정신건강복지센터에   방문신청 및 주변인 발굴 및 상담의뢰"
+            "공주시정신건강복지센터에  방문신청 및 상담의뢰"
         ],
         "applicationOrg": "충청남도 공주시",
         "applicationUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110246&bnefType=all&svcId=450000000147",
@@ -165356,7 +165356,7 @@
             "maxAge": 120
         },
         "difficultyScore": 3,
-        "roiScore": 64
+        "roiScore": 0
     },
     {
         "id": "450000000149",
@@ -249194,8 +249194,8 @@
         "id": "507000000757",
         "title": "다문화가족 초·중·고등학생 자녀 학원비 지원",
         "amount": 100000,
-        "deadline": "2026-01-13",
-        "daysLeft": -337,
+        "deadline": "2026-01-23",
+        "daysLeft": -327,
         "category": "교육",
         "summary": "다문화가족의 초·중·고 자녀에게 학원비 지원",
         "period": "",
@@ -431417,7 +431417,7 @@
     },
     {
         "id": "o00043900003",
-        "title": "2026년 경기도 장애인 평생교육이용권 지원(우수이용자[2차] 모집)",
+        "title": "[모집종료] 2026년 경기도 장애인 평생교육이용권 지원(우수이용자[2차] 모집)",
         "amount": 350000,
         "deadline": "2026-12-03",
         "daysLeft": -13,
@@ -461612,8 +461612,7 @@
         "summary": "후천적 시각장애인을 위한 맞춤형 재활 및 교육 프로그램 실시",
         "period": "",
         "eligibility": [
-            "중도 시각장애인",
-            "지원대상과 동일"
+            "중도 시각장애인"
         ],
         "documents": [
             {
@@ -461622,7 +461621,7 @@
         ],
         "procedure": [
             "방문 및 전화",
-            "(방문주소:서울시 노원구 동일로1335,702호)"
+            "(방문주소: 서울특별시 영등포구 의사당대로 22 이룸센터 601호 한국시각장애인연합회)"
         ],
         "applicationOrg": "보건복지부",
         "applicationUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=16192&bnefType=all&svcId=WII000000520",
@@ -461644,7 +461643,7 @@
                 "기타"
             ]
         },
-        "difficultyScore": 4,
+        "difficultyScore": 3,
         "roiScore": 0
     },
     {
